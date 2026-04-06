@@ -84,4 +84,4 @@ Neural networks may seem complex, but at their core they are just graphs, number
 **Source:** Andrej Karpathy  
 **Reference:** https://github.com/karpathy/micrograd  
 
-This repository is created purely for learning purposes and is almost an exact replica of the original source mentioned above.
+Built on Karpathy's micrograd as a foundation. Extended with step-by-step manual gradient derivations, visual gradient intuition, explicit bug identification, and a three-tier progressive structure — basics, intermediate, and advanced — for anyone who wants to build genuine understanding of how neural networks actually learn.
