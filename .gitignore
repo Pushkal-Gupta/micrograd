@@ -1,3 +1,5 @@
 .DS_Store
 .ipynb_checkpoints/
 __pycache__/
+# extensionless Graphviz source written next to computation_graph.svg
+Visualize/computation_graph
